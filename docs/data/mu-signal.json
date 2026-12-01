@@ -3,7 +3,7 @@
   "signal_method_version": "mu-wealth-gate-v1",
   "symbol": "MU",
   "company": "Micron Technology",
-  "generated_at": "2026-11-30T11:36:46.607422+08:00",
+  "generated_at": "2026-12-01T19:01:59.274687+08:00",
   "max_age_hours": 72,
   "source": "V Stock Intelligence",
   "source_url": "https://vasanthan1276.github.io/stock-intelligence-dashboard/micron/",
@@ -11,13 +11,13 @@
   "price_outlook": "up",
   "thesis": "neutral",
   "gate_hint": "defer",
-  "price_usd": 646.95,
+  "price_usd": 690.46,
   "scores": {
-    "overall": 57,
-    "short_term": 17,
-    "long_term": 88,
-    "technical": 25,
-    "momentum": 2,
+    "overall": 62,
+    "short_term": 29,
+    "long_term": 89,
+    "technical": 40,
+    "momentum": 8,
     "fundamental": 95,
     "valuation": 93,
     "data_quality_pct": 100
@@ -29,17 +29,17 @@
   },
   "analyst": {
     "recommendation": "STRONG BUY",
-    "mean_target_usd": 1529.6888,
+    "mean_target_usd": 1503.0222,
     "high_target_usd": 3000.0,
     "low_target_usd": 361.0,
-    "upside_pct": 136.45,
+    "upside_pct": 117.68,
     "opinion_count": 45
   },
   "technical_context": {
-    "rsi": 40.33,
-    "ma20_usd": 728.4355,
-    "ma50_usd": 888.8642,
-    "ma200_usd": 777.6623
+    "rsi": 44.44,
+    "ma20_usd": 718.7215,
+    "ma50_usd": 882.3574,
+    "ma200_usd": 779.0447
   },
   "reasons": [
     "Short-term technical/momentum view is weak.",
