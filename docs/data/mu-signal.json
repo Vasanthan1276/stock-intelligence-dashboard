@@ -3,7 +3,7 @@
   "signal_method_version": "mu-wealth-gate-v1",
   "symbol": "MU",
   "company": "Micron Technology",
-  "generated_at": "2026-12-04T19:08:35.319689+08:00",
+  "generated_at": "2026-12-05T11:43:03.427531+08:00",
   "max_age_hours": 72,
   "source": "V Stock Intelligence",
   "source_url": "https://vasanthan1276.github.io/stock-intelligence-dashboard/micron/",
@@ -11,13 +11,13 @@
   "price_outlook": "up",
   "thesis": "positive",
   "gate_hint": "defer",
-  "price_usd": 761.1,
+  "price_usd": 727.08,
   "scores": {
-    "overall": 66,
-    "short_term": 41,
+    "overall": 65,
+    "short_term": 40,
     "long_term": 89,
     "technical": 55,
-    "momentum": 14,
+    "momentum": 12,
     "fundamental": 95,
     "valuation": 88,
     "data_quality_pct": 100
@@ -32,14 +32,14 @@
     "mean_target_usd": 1499.6888,
     "high_target_usd": 3000.0,
     "low_target_usd": 361.0,
-    "upside_pct": 97.04,
+    "upside_pct": 106.26,
     "opinion_count": 45
   },
   "technical_context": {
-    "rsi": 50.81,
-    "ma20_usd": 705.135,
-    "ma50_usd": 862.3612,
-    "ma200_usd": 783.9437
+    "rsi": 47.85,
+    "ma20_usd": 708.6695,
+    "ma50_usd": 855.2922,
+    "ma200_usd": 785.4924
   },
   "reasons": [
     "Overall investment score is positive.",
