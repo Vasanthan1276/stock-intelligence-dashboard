@@ -3,7 +3,7 @@
   "signal_method_version": "mu-wealth-gate-v1",
   "symbol": "MU",
   "company": "Micron Technology",
-  "generated_at": "2026-12-12T19:54:42.539172+08:00",
+  "generated_at": "2026-12-14T18:04:15.975598+08:00",
   "max_age_hours": 72,
   "source": "V Stock Intelligence",
   "source_url": "https://vasanthan1276.github.io/stock-intelligence-dashboard/micron/",
@@ -29,10 +29,10 @@
   },
   "analyst": {
     "recommendation": "STRONG BUY",
-    "mean_target_usd": 1431.6888,
+    "mean_target_usd": 1417.9111,
     "high_target_usd": 3000.0,
     "low_target_usd": 361.0,
-    "upside_pct": 89.19,
+    "upside_pct": 87.37,
     "opinion_count": 45
   },
   "technical_context": {
