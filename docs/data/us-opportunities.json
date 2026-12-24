@@ -1,0 +1,1869 @@
+{
+  "schema_version": "us-opportunities-v1",
+  "stock_snapshot_as_of": "2026-12-24T10:51:00+08:00",
+  "stock_source": "Initial seed from public dashboard table and per-stock reports · 24 Dec 10:51 SGT",
+  "scoring_model_version": "v2-sector-specific",
+  "scope": "Public research from the existing US-market scan only. No holdings, balances, trade instructions, personal allocations or new scores.",
+  "candidates": [
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "sector": "Semiconductors",
+      "quantitative": {
+        "price_usd": 399.65,
+        "overall": 86.0,
+        "rating": "Strong Buy",
+        "technical": 83.0,
+        "momentum": 82.0,
+        "fundamental": 95.0,
+        "valuation": 76.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 502.07,
+        "analyst_upside": 25.63,
+        "analyst_count": 47
+      },
+      "research_check": "Review memory or chip cycles, customer concentration, inventory, capacity, and gross margins."
+    },
+    {
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "sector": "Energy",
+      "quantitative": {
+        "price_usd": 135.37,
+        "overall": 84.0,
+        "rating": "Strong Buy",
+        "technical": 80.0,
+        "momentum": 79.0,
+        "fundamental": 89.0,
+        "valuation": 81.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 154.31,
+        "analyst_upside": 13.99,
+        "analyst_count": 29
+      },
+      "research_check": "Review commodity sensitivity, production, capital spending, and balance-sheet resilience."
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron",
+      "sector": "Energy",
+      "quantitative": {
+        "price_usd": 208.5,
+        "overall": 82.0,
+        "rating": "Strong Buy",
+        "technical": 80.0,
+        "momentum": 74.0,
+        "fundamental": 88.0,
+        "valuation": 81.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 241.52,
+        "analyst_upside": 15.84,
+        "analyst_count": 25
+      },
+      "research_check": "Review commodity sensitivity, production, capital spending, and balance-sheet resilience."
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 134.94,
+        "overall": 82.0,
+        "rating": "Strong Buy",
+        "technical": 85.0,
+        "momentum": 94.0,
+        "fundamental": 74.0,
+        "valuation": 81.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 138.43,
+        "analyst_upside": 2.58,
+        "analyst_count": 32
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 732.04,
+        "overall": 82.0,
+        "rating": "Strong Buy",
+        "technical": 93.0,
+        "momentum": 80.0,
+        "fundamental": 88.0,
+        "valuation": 52.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 840.88,
+        "analyst_upside": 14.87,
+        "analyst_count": 59
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 205.75,
+        "overall": 81.0,
+        "rating": "Strong Buy",
+        "technical": 93.0,
+        "momentum": 90.0,
+        "fundamental": 89.0,
+        "valuation": 25.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 224.84,
+        "analyst_upside": 9.28,
+        "analyst_count": 33
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "BLK",
+      "name": "BlackRock",
+      "sector": "Financials",
+      "quantitative": {
+        "price_usd": 1129.72,
+        "overall": 80.0,
+        "rating": "Strong Buy",
+        "technical": 80.0,
+        "momentum": 70.0,
+        "fundamental": 89.0,
+        "valuation": 71.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 1372.78,
+        "analyst_upside": 21.51,
+        "analyst_count": 18
+      },
+      "research_check": "Review capital, credit losses, funding costs, fee income, and return on equity."
+    },
+    {
+      "ticker": "ABNB",
+      "name": "Airbnb",
+      "sector": "Consumer / Technology",
+      "quantitative": {
+        "price_usd": 184.61,
+        "overall": 79.0,
+        "rating": "Buy",
+        "technical": 85.0,
+        "momentum": 90.0,
+        "fundamental": 85.0,
+        "valuation": 37.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 208.25,
+        "analyst_upside": 12.81,
+        "analyst_count": 40
+      },
+      "research_check": "Review recent issuer filings, cash flow, valuation, debt and company-specific risks."
+    },
+    {
+      "ticker": "CRTO",
+      "name": "Criteo",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 26.68,
+        "overall": 79.0,
+        "rating": "Buy",
+        "technical": 93.0,
+        "momentum": 97.0,
+        "fundamental": 56.0,
+        "valuation": 96.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 21.7,
+        "analyst_upside": -18.67,
+        "analyst_count": 10
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "XOM",
+      "name": "Exxon Mobil",
+      "sector": "Energy",
+      "quantitative": {
+        "price_usd": 159.18,
+        "overall": 79.0,
+        "rating": "Buy",
+        "technical": 80.0,
+        "momentum": 64.0,
+        "fundamental": 86.0,
+        "valuation": 81.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 183.57,
+        "analyst_upside": 15.32,
+        "analyst_count": 23
+      },
+      "research_check": "Review commodity sensitivity, production, capital spending, and balance-sheet resilience."
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 176.01,
+        "overall": 78.0,
+        "rating": "Buy",
+        "technical": 85.0,
+        "momentum": 97.0,
+        "fundamental": 84.0,
+        "valuation": 25.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 177.72,
+        "analyst_upside": 0.97,
+        "analyst_count": 50
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer / Technology",
+      "quantitative": {
+        "price_usd": 273.24,
+        "overall": 77.0,
+        "rating": "Buy",
+        "technical": 100.0,
+        "momentum": 82.0,
+        "fundamental": 66.0,
+        "valuation": 62.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 327.2,
+        "analyst_upside": 19.75,
+        "analyst_count": 61
+      },
+      "research_check": "Review recent issuer filings, cash flow, valuation, debt and company-specific risks."
+    },
+    {
+      "ticker": "PTON",
+      "name": "Peloton Interactive",
+      "sector": "Consumer / Technology",
+      "quantitative": {
+        "price_usd": 5.71,
+        "overall": 77.0,
+        "rating": "Buy",
+        "technical": 100.0,
+        "momentum": 67.0,
+        "fundamental": 79.0,
+        "valuation": 46.0,
+        "data_quality": 80.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 7.76,
+        "analyst_upside": 35.9,
+        "analyst_count": 15
+      },
+      "research_check": "Review recent issuer filings, cash flow, valuation, debt and company-specific risks."
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 719.78,
+        "overall": 77.0,
+        "rating": "Buy",
+        "technical": 100.0,
+        "momentum": 82.0,
+        "fundamental": 71.0,
+        "valuation": 47.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 766.01,
+        "analyst_upside": 6.42,
+        "analyst_count": 28
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "V",
+      "name": "Visa",
+      "sector": "Financials",
+      "quantitative": {
+        "price_usd": 440.76,
+        "overall": 77.0,
+        "rating": "Buy",
+        "technical": 100.0,
+        "momentum": 86.0,
+        "fundamental": 74.0,
+        "valuation": 37.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 460.55,
+        "analyst_upside": 4.49,
+        "analyst_count": 38
+      },
+      "research_check": "Review capital, credit losses, funding costs, fee income, and return on equity."
+    },
+    {
+      "ticker": "KMI",
+      "name": "Kinder Morgan",
+      "sector": "Energy",
+      "quantitative": {
+        "price_usd": 33.58,
+        "overall": 76.0,
+        "rating": "Buy",
+        "technical": 100.0,
+        "momentum": 64.0,
+        "fundamental": 69.0,
+        "valuation": 72.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 37.45,
+        "analyst_upside": 11.54,
+        "analyst_count": 22
+      },
+      "research_check": "Review commodity sensitivity, production, capital spending, and balance-sheet resilience."
+    },
+    {
+      "ticker": "PINS",
+      "name": "Pinterest",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 20.7,
+        "overall": 76.0,
+        "rating": "Buy",
+        "technical": 90.0,
+        "momentum": 80.0,
+        "fundamental": 65.0,
+        "valuation": 80.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 24.89,
+        "analyst_upside": 20.25,
+        "analyst_count": 37
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX",
+      "sector": "Industrials",
+      "quantitative": {
+        "price_usd": 209.39,
+        "overall": 76.0,
+        "rating": "Buy",
+        "technical": 100.0,
+        "momentum": 80.0,
+        "fundamental": 69.0,
+        "valuation": 47.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 227.83,
+        "analyst_upside": 8.81,
+        "analyst_count": 24
+      },
+      "research_check": "Review order books, cyclicality, margins, capex, and leverage."
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments",
+      "sector": "Semiconductors",
+      "quantitative": {
+        "price_usd": 293.7,
+        "overall": 76.0,
+        "rating": "Buy",
+        "technical": 100.0,
+        "momentum": 47.0,
+        "fundamental": 93.0,
+        "valuation": 48.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 341.55,
+        "analyst_upside": 16.29,
+        "analyst_count": 29
+      },
+      "research_check": "Review memory or chip cycles, customer concentration, inventory, capacity, and gross margins."
+    },
+    {
+      "ticker": "VZ",
+      "name": "Verizon",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 50.86,
+        "overall": 76.0,
+        "rating": "Buy",
+        "technical": 83.0,
+        "momentum": 76.0,
+        "fundamental": 66.0,
+        "valuation": 90.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 50.32,
+        "analyst_upside": -1.07,
+        "analyst_count": 22
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    },
+    {
+      "ticker": "DOCU",
+      "name": "DocuSign",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 80.69,
+        "overall": 75.0,
+        "rating": "Buy",
+        "technical": 70.0,
+        "momentum": 85.0,
+        "fundamental": 78.0,
+        "valuation": 61.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 85.8,
+        "analyst_upside": 6.33,
+        "analyst_count": 15
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 460.21,
+        "overall": 75.0,
+        "rating": "Buy",
+        "technical": 80.0,
+        "momentum": 57.0,
+        "fundamental": 90.0,
+        "valuation": 52.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 635.32,
+        "analyst_upside": 38.05,
+        "analyst_count": 54
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "ZBRA",
+      "name": "Zebra Technologies",
+      "sector": "Industrials / Technology",
+      "quantitative": {
+        "price_usd": 324.69,
+        "overall": 75.0,
+        "rating": "Buy",
+        "technical": 80.0,
+        "momentum": 64.0,
+        "fundamental": 78.0,
+        "valuation": 71.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 407.06,
+        "analyst_upside": 25.37,
+        "analyst_count": 16
+      },
+      "research_check": "Review recent issuer filings, cash flow, valuation, debt and company-specific risks."
+    },
+    {
+      "ticker": "BMBL",
+      "name": "Bumble",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 6.04,
+        "overall": 73.0,
+        "rating": "Buy",
+        "technical": 78.0,
+        "momentum": 86.0,
+        "fundamental": 55.0,
+        "valuation": 96.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "NONE",
+        "analyst_target": 4.51,
+        "analyst_upside": -25.29,
+        "analyst_count": 4
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    },
+    {
+      "ticker": "IDXX",
+      "name": "IDEXX Laboratories",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 724.43,
+        "overall": 73.0,
+        "rating": "Buy",
+        "technical": 85.0,
+        "momentum": 91.0,
+        "fundamental": 75.0,
+        "valuation": 25.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 724.67,
+        "analyst_upside": 0.03,
+        "analyst_count": 12
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "quantitative": {
+        "price_usd": 673.37,
+        "overall": 73.0,
+        "rating": "Buy",
+        "technical": 85.0,
+        "momentum": 86.0,
+        "fundamental": 72.0,
+        "valuation": 37.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 734.78,
+        "analyst_upside": 9.12,
+        "analyst_count": 40
+      },
+      "research_check": "Review capital, credit losses, funding costs, fee income, and return on equity."
+    },
+    {
+      "ticker": "MCD",
+      "name": "McDonald's",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 284.84,
+        "overall": 71.0,
+        "rating": "Buy",
+        "technical": 75.0,
+        "momentum": 78.0,
+        "fundamental": 75.0,
+        "valuation": 46.0,
+        "data_quality": 80.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 298.7,
+        "analyst_upside": 4.87,
+        "analyst_count": 30
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "sector": "Consumer Staples",
+      "quantitative": {
+        "price_usd": 175.13,
+        "overall": 71.0,
+        "rating": "Buy",
+        "technical": 85.0,
+        "momentum": 84.0,
+        "fundamental": 64.0,
+        "valuation": 52.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 181.39,
+        "analyst_upside": 3.58,
+        "analyst_count": 23
+      },
+      "research_check": "Review volume growth, pricing power, input costs, and payout sustainability."
+    },
+    {
+      "ticker": "RGEN",
+      "name": "Repligen",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 181.99,
+        "overall": 70.0,
+        "rating": "Buy",
+        "technical": 100.0,
+        "momentum": 73.0,
+        "fundamental": 62.0,
+        "valuation": 35.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 204.05,
+        "analyst_upside": 12.12,
+        "analyst_count": 20
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "ABBV",
+      "name": "AbbVie",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 288.17,
+        "overall": 69.0,
+        "rating": "Buy",
+        "technical": 50.0,
+        "momentum": 78.0,
+        "fundamental": 82.0,
+        "valuation": 55.0,
+        "data_quality": 80.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 318.64,
+        "analyst_upside": 10.57,
+        "analyst_count": 28
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "sector": "Semiconductors",
+      "quantitative": {
+        "price_usd": 487.62,
+        "overall": 69.0,
+        "rating": "Buy",
+        "technical": 100.0,
+        "momentum": 29.0,
+        "fundamental": 92.0,
+        "valuation": 34.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 643.33,
+        "analyst_upside": 31.93,
+        "analyst_count": 49
+      },
+      "research_check": "Review memory or chip cycles, customer concentration, inventory, capacity, and gross margins."
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 169.48,
+        "overall": 67.0,
+        "rating": "Buy",
+        "technical": 65.0,
+        "momentum": 44.0,
+        "fundamental": 76.0,
+        "valuation": 80.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 222.62,
+        "analyst_upside": 31.36,
+        "analyst_count": 24
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    },
+    {
+      "ticker": "UPS",
+      "name": "UPS",
+      "sector": "Industrials",
+      "quantitative": {
+        "price_usd": 113.98,
+        "overall": 67.0,
+        "rating": "Buy",
+        "technical": 78.0,
+        "momentum": 79.0,
+        "fundamental": 57.0,
+        "valuation": 61.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 115.92,
+        "analyst_upside": 1.7,
+        "analyst_count": 26
+      },
+      "research_check": "Review order books, cyclicality, margins, capex, and leverage."
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 64.75,
+        "overall": 66.0,
+        "rating": "Buy",
+        "technical": 58.0,
+        "momentum": 38.0,
+        "fundamental": 86.0,
+        "valuation": 61.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 83.24,
+        "analyst_upside": 28.56,
+        "analyst_count": 44
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    },
+    {
+      "ticker": "FIRY",
+      "name": "Firy",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 15.99,
+        "overall": 65.0,
+        "rating": "Buy",
+        "technical": 70.0,
+        "momentum": 97.0,
+        "fundamental": 51.0,
+        "valuation": 50.0,
+        "data_quality": 70.0,
+        "analyst_recommendation": "NONE",
+        "analyst_target": 9.17,
+        "analyst_upside": -42.67,
+        "analyst_count": 3
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "GE",
+      "name": "GE Aerospace",
+      "sector": "Industrials",
+      "quantitative": {
+        "price_usd": 356.07,
+        "overall": 65.0,
+        "rating": "Buy",
+        "technical": 90.0,
+        "momentum": 67.0,
+        "fundamental": 64.0,
+        "valuation": 25.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 377.68,
+        "analyst_upside": 6.07,
+        "analyst_count": 22
+      },
+      "research_check": "Review order books, cyclicality, margins, capex, and leverage."
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "sector": "Semiconductors",
+      "quantitative": {
+        "price_usd": 771.03,
+        "overall": 65.0,
+        "rating": "Buy",
+        "technical": 45.0,
+        "momentum": 18.0,
+        "fundamental": 95.0,
+        "valuation": 93.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 1287.37,
+        "analyst_upside": 66.97,
+        "analyst_count": 46
+      },
+      "research_check": "Review memory or chip cycles, customer concentration, inventory, capacity, and gross margins."
+    },
+    {
+      "ticker": "TSM",
+      "name": "TSMC",
+      "sector": "Semiconductors",
+      "quantitative": {
+        "price_usd": 349.85,
+        "overall": 65.0,
+        "rating": "Buy",
+        "technical": 45.0,
+        "momentum": 15.0,
+        "fundamental": 95.0,
+        "valuation": 92.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 592.09,
+        "analyst_upside": 69.24,
+        "analyst_count": 20
+      },
+      "research_check": "Review memory or chip cycles, customer concentration, inventory, capacity, and gross margins."
+    },
+    {
+      "ticker": "HON",
+      "name": "Honeywell",
+      "sector": "Industrials",
+      "quantitative": {
+        "price_usd": 231.82,
+        "overall": 63.0,
+        "rating": "Hold",
+        "technical": 75.0,
+        "momentum": 58.0,
+        "fundamental": 58.0,
+        "valuation": 62.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 255.39,
+        "analyst_upside": 10.17,
+        "analyst_count": 23
+      },
+      "research_check": "Review order books, cyclicality, margins, capex, and leverage."
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 1329.23,
+        "overall": 63.0,
+        "rating": "Hold",
+        "technical": 43.0,
+        "momentum": 72.0,
+        "fundamental": 80.0,
+        "valuation": 37.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 1531.43,
+        "analyst_upside": 15.21,
+        "analyst_count": 30
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "sector": "Semiconductors",
+      "quantitative": {
+        "price_usd": 140.81,
+        "overall": 63.0,
+        "rating": "Hold",
+        "technical": 45.0,
+        "momentum": 12.0,
+        "fundamental": 95.0,
+        "valuation": 88.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 231.21,
+        "analyst_upside": 64.2,
+        "analyst_count": 58
+      },
+      "research_check": "Review memory or chip cycles, customer concentration, inventory, capacity, and gross margins."
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 342.43,
+        "overall": 62.0,
+        "rating": "Hold",
+        "technical": 50.0,
+        "momentum": 72.0,
+        "fundamental": 74.0,
+        "valuation": 37.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 350.33,
+        "analyst_upside": 2.31,
+        "analyst_count": 38
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "sector": "Financials",
+      "quantitative": {
+        "price_usd": 815.61,
+        "overall": 62.0,
+        "rating": "Hold",
+        "technical": 45.0,
+        "momentum": 20.0,
+        "fundamental": 84.0,
+        "valuation": 90.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 1010.52,
+        "analyst_upside": 23.9,
+        "analyst_count": 21
+      },
+      "research_check": "Review capital, credit losses, funding costs, fee income, and return on equity."
+    },
+    {
+      "ticker": "TDOC",
+      "name": "Teladoc Health",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 8.46,
+        "overall": 62.0,
+        "rating": "Hold",
+        "technical": 100.0,
+        "momentum": 82.0,
+        "fundamental": 36.0,
+        "valuation": 42.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 8.83,
+        "analyst_upside": 4.41,
+        "analyst_count": 18
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "TRVG",
+      "name": "trivago",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 5.33,
+        "overall": 62.0,
+        "rating": "Hold",
+        "technical": 75.0,
+        "momentum": 68.0,
+        "fundamental": 56.0,
+        "valuation": 45.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "NONE",
+        "analyst_target": 5.19,
+        "analyst_upside": -2.62,
+        "analyst_count": 4
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    },
+    {
+      "ticker": "UPST",
+      "name": "Upstart Holdings",
+      "sector": "Financial Technology",
+      "quantitative": {
+        "price_usd": 18.22,
+        "overall": 62.0,
+        "rating": "Hold",
+        "technical": 45.0,
+        "momentum": 26.0,
+        "fundamental": 79.0,
+        "valuation": 90.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 31.21,
+        "analyst_upside": 71.32,
+        "analyst_count": 14
+      },
+      "research_check": "Review transaction volumes, pricing, regulatory risks, and cash conversion."
+    },
+    {
+      "ticker": "W",
+      "name": "Wayfair",
+      "sector": "Consumer / Technology",
+      "quantitative": {
+        "price_usd": 97.74,
+        "overall": 62.0,
+        "rating": "Hold",
+        "technical": 80.0,
+        "momentum": 58.0,
+        "fundamental": 58.0,
+        "valuation": 46.0,
+        "data_quality": 65.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 135.87,
+        "analyst_upside": 39.01,
+        "analyst_count": 31
+      },
+      "research_check": "Review recent issuer filings, cash flow, valuation, debt and company-specific risks."
+    },
+    {
+      "ticker": "WING",
+      "name": "Wingstop",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 150.68,
+        "overall": 62.0,
+        "rating": "Hold",
+        "technical": 63.0,
+        "momentum": 60.0,
+        "fundamental": 73.0,
+        "valuation": 31.0,
+        "data_quality": 80.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 188.65,
+        "analyst_upside": 25.2,
+        "analyst_count": 26
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola",
+      "sector": "Consumer Staples",
+      "quantitative": {
+        "price_usd": 93.59,
+        "overall": 60.0,
+        "rating": "Hold",
+        "technical": 50.0,
+        "momentum": 68.0,
+        "fundamental": 71.0,
+        "valuation": 37.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 101.04,
+        "analyst_upside": 7.96,
+        "analyst_count": 25
+      },
+      "research_check": "Review volume growth, pricing power, input costs, and payout sustainability."
+    },
+    {
+      "ticker": "NTNX",
+      "name": "Nutanix",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 50.35,
+        "overall": 60.0,
+        "rating": "Hold",
+        "technical": 55.0,
+        "momentum": 39.0,
+        "fundamental": 76.0,
+        "valuation": 52.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 70.27,
+        "analyst_upside": 39.56,
+        "analyst_count": 15
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 117.82,
+        "overall": 60.0,
+        "rating": "Hold",
+        "technical": 65.0,
+        "momentum": 21.0,
+        "fundamental": 69.0,
+        "valuation": 80.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 204.25,
+        "analyst_upside": 73.36,
+        "analyst_count": 41
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML",
+      "sector": "Semiconductor Equipment",
+      "quantitative": {
+        "price_usd": 1365.01,
+        "overall": 59.0,
+        "rating": "Hold",
+        "technical": 45.0,
+        "momentum": 14.0,
+        "fundamental": 95.0,
+        "valuation": 59.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 1967.03,
+        "analyst_upside": 44.1,
+        "analyst_count": 16
+      },
+      "research_check": "Review wafer-fab spending, bookings, customer concentration, and export restrictions."
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 249.31,
+        "overall": 58.0,
+        "rating": "Hold",
+        "technical": 85.0,
+        "momentum": 98.0,
+        "fundamental": 38.0,
+        "valuation": 16.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 169.89,
+        "analyst_upside": -31.85,
+        "analyst_count": 19
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "sector": "Consumer / Technology",
+      "quantitative": {
+        "price_usd": 394.02,
+        "overall": 58.0,
+        "rating": "Hold",
+        "technical": 93.0,
+        "momentum": 67.0,
+        "fundamental": 43.0,
+        "valuation": 25.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 407.37,
+        "analyst_upside": 3.39,
+        "analyst_count": 43
+      },
+      "research_check": "Review recent issuer filings, cash flow, valuation, debt and company-specific risks."
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 205.06,
+        "overall": 57.0,
+        "rating": "Hold",
+        "technical": 23.0,
+        "momentum": 44.0,
+        "fundamental": 81.0,
+        "valuation": 70.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 232.39,
+        "analyst_upside": 13.33,
+        "analyst_count": 33
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "CPNG",
+      "name": "Coupang",
+      "sector": "Consumer / Technology",
+      "quantitative": {
+        "price_usd": 18.37,
+        "overall": 57.0,
+        "rating": "Hold",
+        "technical": 83.0,
+        "momentum": 85.0,
+        "fundamental": 38.0,
+        "valuation": 25.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 22.53,
+        "analyst_upside": 22.66,
+        "analyst_count": 18
+      },
+      "research_check": "Review recent issuer filings, cash flow, valuation, debt and company-specific risks."
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 161.97,
+        "overall": 57.0,
+        "rating": "Hold",
+        "technical": 43.0,
+        "momentum": 72.0,
+        "fundamental": 56.0,
+        "valuation": 61.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 178.5,
+        "analyst_upside": 10.21,
+        "analyst_count": 26
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "MS",
+      "name": "Morgan Stanley",
+      "sector": "Financials",
+      "quantitative": {
+        "price_usd": 167.72,
+        "overall": 57.0,
+        "rating": "Hold",
+        "technical": 38.0,
+        "momentum": 21.0,
+        "fundamental": 78.0,
+        "valuation": 81.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 208.91,
+        "analyst_upside": 24.56,
+        "analyst_count": 22
+      },
+      "research_check": "Review capital, credit losses, funding costs, fee income, and return on equity."
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "sector": "Semiconductor Equipment",
+      "quantitative": {
+        "price_usd": 302.12,
+        "overall": 55.0,
+        "rating": "Hold",
+        "technical": 23.0,
+        "momentum": 8.0,
+        "fundamental": 95.0,
+        "valuation": 71.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 539.69,
+        "analyst_upside": 78.63,
+        "analyst_count": 35
+      },
+      "research_check": "Review wafer-fab spending, bookings, customer concentration, and export restrictions."
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "sector": "Industrials / Technology",
+      "quantitative": {
+        "price_usd": 423.93,
+        "overall": 55.0,
+        "rating": "Hold",
+        "technical": 58.0,
+        "momentum": 55.0,
+        "fundamental": 65.0,
+        "valuation": 25.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 521.85,
+        "analyst_upside": 23.1,
+        "analyst_count": 20
+      },
+      "research_check": "Review recent issuer filings, cash flow, valuation, debt and company-specific risks."
+    },
+    {
+      "ticker": "AXP",
+      "name": "American Express",
+      "sector": "Financials",
+      "quantitative": {
+        "price_usd": 302.54,
+        "overall": 55.0,
+        "rating": "Hold",
+        "technical": 23.0,
+        "momentum": 35.0,
+        "fundamental": 80.0,
+        "valuation": 71.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 364.29,
+        "analyst_upside": 20.41,
+        "analyst_count": 24
+      },
+      "research_check": "Review capital, credit losses, funding costs, fee income, and return on equity."
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 289.42,
+        "overall": 55.0,
+        "rating": "Hold",
+        "technical": 45.0,
+        "momentum": 18.0,
+        "fundamental": 78.0,
+        "valuation": 62.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 391.76,
+        "analyst_upside": 35.36,
+        "analyst_count": 56
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 256.17,
+        "overall": 55.0,
+        "rating": "Hold",
+        "technical": 43.0,
+        "momentum": 44.0,
+        "fundamental": 68.0,
+        "valuation": 52.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 285.76,
+        "analyst_upside": 11.55,
+        "analyst_count": 22
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "sector": "Semiconductor Equipment",
+      "quantitative": {
+        "price_usd": 181.28,
+        "overall": 55.0,
+        "rating": "Hold",
+        "technical": 23.0,
+        "momentum": 8.0,
+        "fundamental": 95.0,
+        "valuation": 71.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 327.23,
+        "analyst_upside": 80.51,
+        "analyst_count": 30
+      },
+      "research_check": "Review wafer-fab spending, bookings, customer concentration, and export restrictions."
+    },
+    {
+      "ticker": "MOMO",
+      "name": "Hello Group",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 4.11,
+        "overall": 55.0,
+        "rating": "Hold",
+        "technical": 45.0,
+        "momentum": 18.0,
+        "fundamental": 62.0,
+        "valuation": 100.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 6.08,
+        "analyst_upside": 47.9,
+        "analyst_count": 7
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    },
+    {
+      "ticker": "SBUX",
+      "name": "Starbucks",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 105.4,
+        "overall": 55.0,
+        "rating": "Hold",
+        "technical": 63.0,
+        "momentum": 62.0,
+        "fundamental": 56.0,
+        "valuation": 31.0,
+        "data_quality": 80.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 111.48,
+        "analyst_upside": 5.77,
+        "analyst_count": 31
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "BMY",
+      "name": "Bristol Myers Squibb",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 56.1,
+        "overall": 54.0,
+        "rating": "Hold",
+        "technical": 20.0,
+        "momentum": 39.0,
+        "fundamental": 72.0,
+        "valuation": 80.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 64.12,
+        "analyst_upside": 14.3,
+        "analyst_count": 24
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar",
+      "sector": "Industrials",
+      "quantitative": {
+        "price_usd": 586.4,
+        "overall": 54.0,
+        "rating": "Hold",
+        "technical": 45.0,
+        "momentum": 21.0,
+        "fundamental": 76.0,
+        "valuation": 52.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 774.76,
+        "analyst_upside": 32.12,
+        "analyst_count": 26
+      },
+      "research_check": "Review order books, cyclicality, margins, capex, and leverage."
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 331.41,
+        "overall": 54.0,
+        "rating": "Hold",
+        "technical": 45.0,
+        "momentum": 55.0,
+        "fundamental": 61.0,
+        "valuation": 52.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 375.66,
+        "analyst_upside": 13.35,
+        "analyst_count": 32
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "sector": "Semiconductor Equipment",
+      "quantitative": {
+        "price_usd": 140.57,
+        "overall": 54.0,
+        "rating": "Hold",
+        "technical": 30.0,
+        "momentum": 12.0,
+        "fundamental": 93.0,
+        "valuation": 52.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 206.81,
+        "analyst_upside": 47.12,
+        "analyst_count": 26
+      },
+      "research_check": "Review wafer-fab spending, bookings, customer concentration, and export restrictions."
+    },
+    {
+      "ticker": "MRK",
+      "name": "Merck",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 137.88,
+        "overall": 54.0,
+        "rating": "Hold",
+        "technical": 43.0,
+        "momentum": 50.0,
+        "fundamental": 60.0,
+        "valuation": 61.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 161.38,
+        "analyst_upside": 17.05,
+        "analyst_count": 26
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm",
+      "sector": "Semiconductors",
+      "quantitative": {
+        "price_usd": 164.19,
+        "overall": 54.0,
+        "rating": "Hold",
+        "technical": 45.0,
+        "momentum": 15.0,
+        "fundamental": 72.0,
+        "valuation": 81.0,
+        "data_quality": 80.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 188.86,
+        "analyst_upside": 15.03,
+        "analyst_count": 29
+      },
+      "research_check": "Review memory or chip cycles, customer concentration, inventory, capacity, and gross margins."
+    },
+    {
+      "ticker": "SLB",
+      "name": "SLB",
+      "sector": "Energy",
+      "quantitative": {
+        "price_usd": 46.38,
+        "overall": 54.0,
+        "rating": "Hold",
+        "technical": 30.0,
+        "momentum": 42.0,
+        "fundamental": 64.0,
+        "valuation": 81.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 61.72,
+        "analyst_upside": 33.08,
+        "analyst_count": 29
+      },
+      "research_check": "Review commodity sensitivity, production, capital spending, and balance-sheet resilience."
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 1046.57,
+        "overall": 53.0,
+        "rating": "Hold",
+        "technical": 43.0,
+        "momentum": 74.0,
+        "fundamental": 59.0,
+        "valuation": 25.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 1119.47,
+        "analyst_upside": 6.97,
+        "analyst_count": 36
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "FVRR",
+      "name": "Fiverr International",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 7.35,
+        "overall": 53.0,
+        "rating": "Hold",
+        "technical": 45.0,
+        "momentum": 24.0,
+        "fundamental": 58.0,
+        "valuation": 91.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 9.08,
+        "analyst_upside": 23.58,
+        "analyst_count": 6
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 153.8,
+        "overall": 52.0,
+        "rating": "Hold",
+        "technical": 20.0,
+        "momentum": 26.0,
+        "fundamental": 71.0,
+        "valuation": 90.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 244.93,
+        "analyst_upside": 59.25,
+        "analyst_count": 54
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "MKL",
+      "name": "Markel Group",
+      "sector": "Financials",
+      "quantitative": {
+        "price_usd": 1863.03,
+        "overall": 52.0,
+        "rating": "Hold",
+        "technical": 18.0,
+        "momentum": 52.0,
+        "fundamental": 61.0,
+        "valuation": 87.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 1998.5,
+        "analyst_upside": 7.27,
+        "analyst_count": 6
+      },
+      "research_check": "Review capital, credit losses, funding costs, fee income, and return on equity."
+    },
+    {
+      "ticker": "DE",
+      "name": "Deere",
+      "sector": "Industrials",
+      "quantitative": {
+        "price_usd": 638.08,
+        "overall": 50.0,
+        "rating": "Hold",
+        "technical": 43.0,
+        "momentum": 46.0,
+        "fundamental": 55.0,
+        "valuation": 52.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 704.05,
+        "analyst_upside": 10.34,
+        "analyst_count": 24
+      },
+      "research_check": "Review order books, cyclicality, margins, capex, and leverage."
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "sector": "Financials",
+      "quantitative": {
+        "price_usd": 308.99,
+        "overall": 50.0,
+        "rating": "Hold",
+        "technical": 23.0,
+        "momentum": 29.0,
+        "fundamental": 66.0,
+        "valuation": 81.0,
+        "data_quality": 80.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 369.96,
+        "analyst_upside": 19.73,
+        "analyst_count": 24
+      },
+      "research_check": "Review capital, credit losses, funding costs, fee income, and return on equity."
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "sector": "Financials",
+      "quantitative": {
+        "price_usd": 46.89,
+        "overall": 48.0,
+        "rating": "Watch",
+        "technical": 45.0,
+        "momentum": 15.0,
+        "fundamental": 49.0,
+        "valuation": 96.0,
+        "data_quality": 80.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 61.2,
+        "analyst_upside": 30.51,
+        "analyst_count": 23
+      },
+      "research_check": "Review capital, credit losses, funding costs, fee income, and return on equity."
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 346.31,
+        "overall": 48.0,
+        "rating": "Watch",
+        "technical": 33.0,
+        "momentum": 26.0,
+        "fundamental": 60.0,
+        "valuation": 71.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 464.69,
+        "analyst_upside": 34.18,
+        "analyst_count": 26
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 123.35,
+        "overall": 48.0,
+        "rating": "Watch",
+        "technical": 50.0,
+        "momentum": 68.0,
+        "fundamental": 46.0,
+        "valuation": 25.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 136.52,
+        "analyst_upside": 10.68,
+        "analyst_count": 42
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "CWH",
+      "name": "Camping World Holdings",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 4.6,
+        "overall": 47.0,
+        "rating": "Watch",
+        "technical": 65.0,
+        "momentum": 27.0,
+        "fundamental": 41.0,
+        "valuation": 62.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "NONE",
+        "analyst_target": 7.11,
+        "analyst_upside": 54.5,
+        "analyst_count": 14
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "NVCR",
+      "name": "NovoCure",
+      "sector": "Healthcare",
+      "quantitative": {
+        "price_usd": 13.07,
+        "overall": 47.0,
+        "rating": "Watch",
+        "technical": 58.0,
+        "momentum": 35.0,
+        "fundamental": 54.0,
+        "valuation": 26.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 25.14,
+        "analyst_upside": 92.37,
+        "analyst_count": 7
+      },
+      "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
+    },
+    {
+      "ticker": "LULU",
+      "name": "Lululemon Athletica",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 95.47,
+        "overall": 45.0,
+        "rating": "Watch",
+        "technical": 8.0,
+        "momentum": 25.0,
+        "fundamental": 65.0,
+        "valuation": 81.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 95,
+        "analyst_upside": -0.5,
+        "analyst_count": 28
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "sector": "Semiconductors",
+      "quantitative": {
+        "price_usd": 58.0,
+        "overall": 44.0,
+        "rating": "Watch",
+        "technical": 45.0,
+        "momentum": 15.0,
+        "fundamental": 59.0,
+        "valuation": 50.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 86.81,
+        "analyst_upside": 49.67,
+        "analyst_count": 42
+      },
+      "research_check": "Review memory or chip cycles, customer concentration, inventory, capacity, and gross margins."
+    },
+    {
+      "ticker": "UA",
+      "name": "Under Armour Class C",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 3.89,
+        "overall": 44.0,
+        "rating": "Watch",
+        "technical": 8.0,
+        "momentum": 17.0,
+        "fundamental": 61.0,
+        "valuation": 96.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "NONE",
+        "analyst_target": null,
+        "analyst_upside": null,
+        "analyst_count": null
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber",
+      "sector": "Technology",
+      "quantitative": {
+        "price_usd": 60.92,
+        "overall": 43.0,
+        "rating": "Watch",
+        "technical": 10.0,
+        "momentum": 21.0,
+        "fundamental": 64.0,
+        "valuation": 71.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 94.67,
+        "analyst_upside": 55.4,
+        "analyst_count": 46
+      },
+      "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
+    },
+    {
+      "ticker": "CHGG",
+      "name": "Chegg",
+      "sector": "Consumer / Technology",
+      "quantitative": {
+        "price_usd": 0.55,
+        "overall": 41.0,
+        "rating": "Watch",
+        "technical": 45.0,
+        "momentum": 27.0,
+        "fundamental": 44.0,
+        "valuation": 46.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "NONE",
+        "analyst_target": 2.79,
+        "analyst_upside": 407.58,
+        "analyst_count": 6
+      },
+      "research_check": "Review recent issuer filings, cash flow, valuation, debt and company-specific risks."
+    },
+    {
+      "ticker": "UAA",
+      "name": "Under Armour Class A",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 4.3,
+        "overall": 39.0,
+        "rating": "Watch",
+        "technical": 15.0,
+        "momentum": 27.0,
+        "fundamental": 51.0,
+        "valuation": 63.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 6.13,
+        "analyst_upside": 42.64,
+        "analyst_count": 18
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "NKE",
+      "name": "Nike",
+      "sector": "Consumer",
+      "quantitative": {
+        "price_usd": 33.01,
+        "overall": 34.0,
+        "rating": "Caution",
+        "technical": 8.0,
+        "momentum": 18.0,
+        "fundamental": 53.0,
+        "valuation": 47.0,
+        "data_quality": 100.0,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 35.41,
+        "analyst_upside": 7.26,
+        "analyst_count": 38
+      },
+      "research_check": "Review demand, pricing power, margin trends, competition, and cash conversion."
+    },
+    {
+      "ticker": "BA",
+      "name": "Boeing",
+      "sector": "Industrials",
+      "quantitative": {
+        "price_usd": 161.19,
+        "overall": 27.0,
+        "rating": "Caution",
+        "technical": 23.0,
+        "momentum": 15.0,
+        "fundamental": 36.0,
+        "valuation": 25.0,
+        "data_quality": 75.0,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 229.75,
+        "analyst_upside": 42.53,
+        "analyst_count": 28
+      },
+      "research_check": "Review order books, cyclicality, margins, capex, and leverage."
+    },
+    {
+      "ticker": "IQ",
+      "name": "iQIYI",
+      "sector": "Communication Services",
+      "quantitative": {
+        "price_usd": 0.48,
+        "overall": 27.0,
+        "rating": "Caution",
+        "technical": 30.0,
+        "momentum": 10.0,
+        "fundamental": 24.0,
+        "valuation": 55.0,
+        "data_quality": 85.0,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 1.07,
+        "analyst_upside": 124.05,
+        "analyst_count": 18
+      },
+      "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
+    }
+  ]
+}

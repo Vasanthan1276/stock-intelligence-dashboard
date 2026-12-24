@@ -1,0 +1,13 @@
+/* Primary navigation: one scoped visual component on modern and legacy pages. */
+#vs-site-chrome{--vs-nav-bg:#09111f;--vs-nav-panel:#121e30;--vs-nav-text:#e9effa;--vs-nav-muted:#a6b6cb;--vs-nav-border:#2b3c54;--vs-nav-blue:#91beff;--vs-nav-active:#1b3352;max-width:1240px;margin:0 auto;font:14px/1.5 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--vs-nav-text);background:var(--vs-nav-bg);color-scheme:dark}
+#vs-site-chrome *{box-sizing:border-box}
+#vs-site-chrome .vs-top{display:flex;align-items:center;gap:12px;padding:22px 28px 16px;border-bottom:1px solid var(--vs-nav-border);background:var(--vs-nav-bg);margin:0}
+#vs-site-chrome .vs-logo{display:grid;place-items:center;width:36px;height:36px;background:var(--vs-nav-active);color:var(--vs-nav-blue);border-radius:10px;font-weight:500;font-size:21px;flex:none;text-decoration:none}
+#vs-site-chrome .vs-brand{font-size:17px;font-weight:500;color:var(--vs-nav-text)}
+#vs-site-chrome .vs-meta{font-size:12px;color:var(--vs-nav-muted)}
+#vs-site-chrome .vs-nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:12px 28px;margin:0;background:var(--vs-nav-panel);border-bottom:1px solid var(--vs-nav-border)}
+#vs-site-chrome .vs-nav a{display:inline-flex;align-items:center;background:transparent;padding:8px 12px;color:var(--vs-nav-muted);font-size:13px;font-weight:400;border:0;border-radius:7px;text-decoration:none;white-space:nowrap}
+#vs-site-chrome .vs-nav a[aria-current="page"]{background:var(--vs-nav-active);color:var(--vs-nav-blue)}
+#vs-site-chrome .vs-nav a:hover{color:var(--vs-nav-blue);background:var(--vs-nav-active);text-decoration:none}
+#vs-site-chrome a:focus-visible{outline:2px solid var(--vs-nav-blue);outline-offset:3px}
+@media(max-width:680px){#vs-site-chrome .vs-top{padding:18px 18px 16px;align-items:center}#vs-site-chrome .vs-brand{font-size:15px}#vs-site-chrome .vs-nav{padding:10px 14px;gap:4px}#vs-site-chrome .vs-nav a{font-size:12px;padding:8px;min-height:44px}}

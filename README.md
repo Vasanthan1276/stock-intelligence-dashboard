@@ -258,3 +258,12 @@ It independently projects the latest saved stock snapshot into a small public re
 - Scores and consensus refresh when the existing workflow runs; original market-data limitations remain. No automatic refresh of editorial research, external named targets or income evidence is claimed. Income basis and date are explicit, and missing data is not zero. The page flags old scan timestamps and data coverage below 70%.
 - The private Wealth Hub can consume the public, read-only v1 JSON via its own secure environment. The page links to the secured Assets view but does not retrieve or publish holdings, balances, tokens or personal financial data. No trades or position sizes are generated. The illustrative income calculator keeps all inputs in the tab.
 - To test: `python -m unittest discover -s tests -p 'test_singapore_opportunities.py' -v`. To regenerate from a saved scan: `python singapore_opportunities.py`. The scheduled additive step runs after the existing generators and is non-blocking for the original dashboard; failed generation leaves the last successful evidence visible with its date.
+
+
+### Shared market opportunities pages
+
+The primary navigation is consistent across Overview, Singapore Opportunities, US Opportunities, Prediction Markets, Micron Report, Guide and Old Dashboard. The modern opportunities views use the same dashboard shell, dark theme, responsive navigation and shared opportunity controls. The legacy reports retain their original research content and presentation beneath the common banner.
+
+- US Opportunities screens the existing US-market universe by sector, rating, ticker/company, original overall/fundamental/valuation scores, analyst upside and data coverage. Its read-only artifact is `docs/data/us-opportunities.json`. Existing USD prices and analyst metrics are displayed without currency conversion or a new score.
+- Singapore Opportunities retains its dated, separately authored research and public JSON artifact. Both use the scheduled scan and publish separately; no private Wealth Hub data or transactions are written.
+- The final `site_chrome.py` publishing step standardises navigation after scheduled generation of the main pages, preserving the legacy report bodies.

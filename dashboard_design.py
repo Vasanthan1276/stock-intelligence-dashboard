@@ -14,6 +14,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from prediction_market_impact import render_impact
+from site_chrome import navigation, shell
 
 DESIGN_MARKER = 'data-dashboard-design="v1"'
 CLASSIC_BAR = '<div id="classic-return" style="padding:12px 4%;background:#14233a;color:#e9effa;font:14px Arial,sans-serif"><a href="./" style="color:#9bcaff">← New Overview</a> · <a href="singapore-opportunities/" style="color:#9bcaff">Singapore Opportunities</a> · Old Dashboard layout · Updated with the same scheduled scans</div>'
@@ -90,35 +91,12 @@ class ClassicRows(HTMLParser):
 
 
 def classic_page(original):
-    if 'id="classic-return"' in original:
+    if 'id="classic-return"' in original or 'id="vs-site-chrome"' in original:
         return original
     if DESIGN_MARKER in original:
         raise ValueError('Refusing to archive the new layout as the old dashboard.')
     # The single base preserves every existing stock/report link and filter script.
     return original.replace('<head>', '<head>\n<base href="../">', 1).replace('<body>', '<body>\n' + CLASSIC_BAR, 1)
-
-
-def navigation(active, prefix):
-    links = [('Overview', prefix, 'overview'), ('Singapore Opportunities', prefix + 'singapore-opportunities/', 'singapore'), ('Prediction Markets', prefix + 'prediction-markets/', 'predictions'),
-             ('Micron Report', prefix + 'micron/', 'micron'), ('Guide', prefix + 'guide/', 'guide'),
-             ('Old Dashboard', prefix + 'classic/', 'classic')]
-    return '<nav class="vs-nav" aria-label="Main navigation">' + ''.join(
-        f'<a href="{href}"{chr(32) + "aria-current=\"page\"" if key == active else ""}>{label}</a>'
-        for label, href, key in links) + '</nav>'
-
-
-def shell(title, active, body, prefix='./'):
-    return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)} | V Stock Intelligence</title>
-<link rel="stylesheet" href="{prefix}assets/dashboard.css">
-<script src="{prefix}assets/dashboard.js" defer></script></head>
-<body><a class="skip-link" href="#main-content">Skip to content</a><div id="vstock-app" {DESIGN_MARKER}>
-<header class="vs-top"><a class="vs-logo" href="{prefix}" aria-label="V Stock Intelligence overview">V</a>
-<div><div class="vs-brand">V Stock Intelligence</div><div class="vs-meta">US &amp; Singapore · Your research dashboard</div></div></header>
-{navigation(active, prefix)}<main class="vs-main" id="main-content">{body}</main>
-<footer class="vs-foot"><span>V Stock Intelligence · Sector-specific quantitative research</span><span>Ratings and scenarios are research inputs, not trade instructions.</span></footer>
-</div></body></html>'''
 
 
 def heading(title, subtitle, timestamp, source):

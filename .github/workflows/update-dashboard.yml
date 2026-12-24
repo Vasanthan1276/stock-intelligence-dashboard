@@ -179,6 +179,16 @@ jobs:
         run: |
           python -m unittest discover -s tests -p 'test_singapore_opportunities.py' -v && python singapore_opportunities.py
 
+      - name: Test and publish US research lens (additive)
+        continue-on-error: true
+        run: |
+          python -m unittest discover -s tests -p 'test_us_opportunities.py' -v && python us_opportunities.py
+
+      - name: Standardise primary navigation across dashboard pages
+        run: |
+          python -m unittest discover -s tests -p 'test_site_chrome.py' -v
+          python site_chrome.py
+
       - name: Commit updated dashboards and signals
         run: |
           git config user.name "github-actions[bot]"

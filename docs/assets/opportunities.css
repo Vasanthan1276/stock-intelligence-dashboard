@@ -1,0 +1,40 @@
+/* Both market research views use the dashboard shell, typography and colour tokens. */
+#vstock-app .opportunities-page .hero{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:start;margin-bottom:22px}
+#vstock-app .opportunities-page .hero h1{margin:4px 0 8px}
+#vstock-app .opportunities-page .hero p{color:var(--vs-muted);max-width:680px}
+#vstock-app .opportunities-page .kicker{font-size:11px;letter-spacing:1px;color:var(--vs-blue)}
+#vstock-app .opportunities-page .hero aside{display:grid;gap:4px;padding:16px 20px;background:var(--vs-surface);border:1px solid var(--vs-border);border-radius:10px}
+#vstock-app .opportunities-page .hero aside strong{font-size:12px;color:var(--vs-muted);margin-top:5px}
+#vstock-app .opportunities-page .hero aside small{color:var(--vs-muted)}
+#vstock-app .opportunities-page .warning{background:var(--vs-amber-bg);color:var(--vs-amber);border-left:3px solid var(--vs-amber);border-radius:6px;padding:14px;margin:14px 0 22px;font-size:13px}
+#vstock-app .opportunities-page .briefs,#vstock-app .opportunities-page .lower{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:22px}
+#vstock-app .opportunities-page .briefs article,#vstock-app .opportunities-page .panel{border:1px solid var(--vs-border);border-radius:12px;background:var(--vs-surface);padding:20px}
+#vstock-app .opportunities-page .panel{margin-bottom:22px}
+#vstock-app .opportunities-page h2{margin-bottom:8px}
+#vstock-app .opportunities-page p:not(.warning){color:var(--vs-muted)}
+#vstock-app .opportunities-page .panel-head{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:start}
+#vstock-app .opportunities-page .controls{display:flex;align-items:end;flex-wrap:wrap;gap:12px}
+#vstock-app .opportunities-page label{display:grid;gap:5px;font-size:12px;color:var(--vs-muted)}
+#vstock-app .opportunities-page .check-label,#vstock-app .opportunities-page label:has(input[type=checkbox]){display:flex;align-items:center;gap:5px;padding:10px 0}
+#vstock-app .opportunities-page input[type=checkbox]{width:auto;accent-color:var(--vs-blue)}
+#vstock-app .opportunities-page #count{margin-top:12px}
+#vstock-app .opportunities-page table{min-width:850px}
+#vstock-app .opportunities-page th{white-space:nowrap}
+#vstock-app .opportunities-page td:first-child{width:32%}
+#vstock-app .opportunities-page td:nth-child(2){white-space:nowrap}
+#vstock-app .opportunities-page .stock-name{font-weight:500}
+#vstock-app .opportunities-page .muted,#vstock-app .opportunities-page small{font-size:12px;color:var(--vs-muted)}
+#vstock-app .opportunities-page .muted,#vstock-app .opportunities-page td small{display:block}
+#vstock-app .opportunities-page .limited{color:var(--vs-amber)}
+#vstock-app .opportunities-page details p{margin:8px 0}
+#vstock-app .opportunities-page .note{font-size:12px;color:var(--vs-muted);margin-top:14px}
+#vstock-app .opportunities-page .lower{grid-template-columns:1fr 1fr}
+#vstock-app .opportunities-page .lower .panel{margin:0}
+#vstock-app .opportunities-page .lower label{margin-top:14px}
+#vstock-app .opportunities-page .results{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:15px 0}
+#vstock-app .opportunities-page .results>div{background:var(--vs-raised);border-radius:8px;padding:12px}
+#vstock-app .opportunities-page .results strong{display:block;font-size:23px;color:var(--vs-blue);font-variant-numeric:tabular-nums}
+#vstock-app .opportunities-page .btn{display:inline-block;background:var(--vs-blue-bg);color:var(--vs-blue);border-radius:7px;padding:8px 14px;margin:14px 0 5px}
+#vstock-app .opportunities-page .lower article p+p{margin-top:10px}
+#vstock-app .opportunities-page .empty{padding:14px;background:var(--vs-raised);border-radius:8px;margin-top:12px}
+@media(max-width:760px){#vstock-app .opportunities-page .hero,#vstock-app .opportunities-page .briefs,#vstock-app .opportunities-page .lower{grid-template-columns:1fr;gap:12px}#vstock-app .opportunities-page .panel,#vstock-app .opportunities-page .briefs article{padding:16px}#vstock-app .opportunities-page .controls{width:100%}#vstock-app .opportunities-page .controls label:not(.check-label){flex:1 1 130px}#vstock-app .opportunities-page .hero aside{padding:14px}}
