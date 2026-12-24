@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 from prediction_market_impact import render_impact
 
 DESIGN_MARKER = 'data-dashboard-design="v1"'
-CLASSIC_BAR = '<div id="classic-return" style="padding:12px 4%;background:#14233a;color:#e9effa;font:14px Arial,sans-serif"><a href="./" style="color:#9bcaff">← New Overview</a> · Old Dashboard layout · Updated with the same scheduled scans</div>'
+CLASSIC_BAR = '<div id="classic-return" style="padding:12px 4%;background:#14233a;color:#e9effa;font:14px Arial,sans-serif"><a href="./" style="color:#9bcaff">← New Overview</a> · <a href="singapore-opportunities/" style="color:#9bcaff">Singapore Opportunities</a> · Old Dashboard layout · Updated with the same scheduled scans</div>'
 
 
 def esc(value):
@@ -99,7 +99,7 @@ def classic_page(original):
 
 
 def navigation(active, prefix):
-    links = [('Overview', prefix, 'overview'), ('Prediction Markets', prefix + 'prediction-markets/', 'predictions'),
+    links = [('Overview', prefix, 'overview'), ('Singapore Opportunities', prefix + 'singapore-opportunities/', 'singapore'), ('Prediction Markets', prefix + 'prediction-markets/', 'predictions'),
              ('Micron Report', prefix + 'micron/', 'micron'), ('Guide', prefix + 'guide/', 'guide'),
              ('Old Dashboard', prefix + 'classic/', 'classic')]
     return '<nav class="vs-nav" aria-label="Main navigation">' + ''.join(

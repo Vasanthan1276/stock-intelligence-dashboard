@@ -1,0 +1,418 @@
+{
+  "schema_version": "singapore-opportunities-v1",
+  "stock_snapshot_as_of": "2026-12-24T10:51:00+08:00",
+  "stock_source": "Published per-stock reports (24 Dec 10:51 SGT; initial seed)",
+  "scoring_model_version": "v2-sector-specific",
+  "research_as_of": "2026-12-24",
+  "status": "ready",
+  "scope": "Public research only; no holdings, balances, orders, private identifiers or personalised recommendations.",
+  "sources": {
+    "st": {
+      "title": "The Straits Times · 2027 Singapore investment outlook",
+      "date": "2026-12-23",
+      "url": "https://www.straitstimes.com/business/where-to-invest-10000-in-2027-as-singapore-bank-shares-retreat"
+    },
+    "dbs": {
+      "title": "DBS · Singapore Market Focus",
+      "date": "2026-12-15",
+      "url": "https://www.dbs.com/insightsdirect/api/s3/dbs-buffer/article_attachment/20261215/17-25-57_SG_Market_Focus_15Dec2026.pdf"
+    },
+    "reits": {
+      "title": "DBS · S-REIT 2027 outlook",
+      "date": "2026-12-08",
+      "url": "https://www.dbs.com/insightsdirect/api/s3/dbs-buffer/article_attachment/20261208/07-36-48_SG_REITs_outlook_2027_8dec26.pdf"
+    },
+    "banks": {
+      "title": "FSM · Singapore bank valuation review",
+      "date": "2026-12-18",
+      "url": "https://fsm.global/sg/article/rcms414062/singapore-banks-sell-off-resets-valuations-while-earnings-resilience-h"
+    },
+    "singtel": {
+      "title": "Singtel · official dividend information",
+      "date": "2026-12-24",
+      "url": "https://www.singtel.com/about-us/investor-relations/dividends"
+    },
+    "singtel_ttm": {
+      "title": "Singtel · historical dividend summary",
+      "date": "2026-12-23",
+      "url": "https://stockanalysis.com/quote/sgx/Z74/dividend/"
+    },
+    "dbs_div": {
+      "title": "DBS · official dividend information",
+      "date": "2026-12-24",
+      "url": "https://www.dbs.com/investors/dividend/default.page"
+    },
+    "clar_div": {
+      "title": "Ascendas REIT · historical distribution summary",
+      "date": "2026-12-23",
+      "url": "https://stockanalysis.com/quote/sgx/A17U/dividend/"
+    },
+    "clar": {
+      "title": "Ascendas REIT · official investor relations",
+      "date": "2026-12-24",
+      "url": "https://investor.capitaland-ascendasreit.com/"
+    }
+  },
+  "candidates": [
+    {
+      "ticker": "Z74.SI",
+      "name": "Singtel",
+      "sector": "Telecom",
+      "research_as_of": "2026-12-24",
+      "research_status": "Research evidence available — verify issuer data",
+      "thesis": "Regional mobile operations and digital infrastructure may grow earnings.",
+      "risks": "Network investment, competition and execution risk.",
+      "verify_next": "Underlying earnings, cash flow, ordinary dividend coverage.",
+      "source_ids": [
+        "st",
+        "dbs",
+        "singtel"
+      ],
+      "income_evidence": {
+        "annual_per_unit_sgd": 0.19,
+        "basis": "Approximate trailing 12-month dividend; may include value-realisation distributions.",
+        "source": "singtel_ttm"
+      },
+      "external_target": {
+        "price_sgd": 5.46,
+        "source": "st",
+        "label": "DBS target reported in the article"
+      },
+      "quantitative": {
+        "price_sgd": 4.26,
+        "overall": 64,
+        "rating": "Hold",
+        "technical": 58,
+        "momentum": 44,
+        "fundamental": 75,
+        "valuation": 72,
+        "data_quality": 100,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 5.13,
+        "analyst_upside": 20.54,
+        "analyst_count": 16
+      }
+    },
+    {
+      "ticker": "D05.SI",
+      "name": "DBS Group",
+      "sector": "Bank",
+      "research_as_of": "2026-12-24",
+      "research_status": "Limited coverage — verify fundamentals",
+      "thesis": "The correction has reduced valuation multiples; capital strength supports distributions.",
+      "risks": "Deposit costs, credit losses and commercial property exposure.",
+      "verify_next": "CET1, NIM, non-performing loans and sustainable ordinary payouts.",
+      "source_ids": [
+        "st",
+        "banks",
+        "dbs_div"
+      ],
+      "income_evidence": {
+        "annual_per_unit_sgd": 2.64,
+        "basis": "Annualised ordinary dividend at 66 cents per quarter; not a forecast.",
+        "temporary_annualised_per_unit_sgd": 0.6,
+        "temporary_note": "Separate 15-cent quarterly capital return planned through 2027; subject to change.",
+        "source": "dbs_div"
+      },
+      "external_target": {
+        "price_sgd": 73.8,
+        "source": "banks",
+        "label": "FSM target"
+      },
+      "quantitative": {
+        "price_sgd": 60.93,
+        "overall": 54,
+        "rating": "Hold",
+        "technical": 35,
+        "momentum": 18,
+        "fundamental": 71,
+        "valuation": 56,
+        "data_quality": 35,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 76.68,
+        "analyst_upside": 25.84,
+        "analyst_count": 17
+      }
+    },
+    {
+      "ticker": "A17U.SI",
+      "name": "CapitaLand Ascendas REIT",
+      "sector": "REIT",
+      "research_as_of": "2026-12-24",
+      "research_status": "Research evidence available — verify issuer data",
+      "thesis": "Potential rental growth and contributions from acquisitions.",
+      "risks": "Higher funding costs, vacancy and industrial/data-centre overlap.",
+      "verify_next": "DPU, gearing, debt maturities, hedging, occupancy and reversions.",
+      "source_ids": [
+        "st",
+        "reits",
+        "clar"
+      ],
+      "income_evidence": {
+        "annual_per_unit_sgd": 0.15,
+        "basis": "Approximate trailing 12-month distribution, not a forecast.",
+        "source": "clar_div"
+      },
+      "external_target": null,
+      "quantitative": {
+        "price_sgd": 2.15,
+        "overall": 64,
+        "rating": "Hold",
+        "technical": 45,
+        "momentum": 24,
+        "fundamental": 69,
+        "valuation": 78,
+        "data_quality": 100,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 2.89,
+        "analyst_upside": 34.62,
+        "analyst_count": 16
+      }
+    },
+    {
+      "ticker": "C38U.SI",
+      "name": "CapitaLand Integrated Commercial Trust",
+      "sector": "REIT",
+      "research_as_of": "2026-12-24",
+      "research_status": "Research evidence available — verify issuer data",
+      "thesis": "Retail and office income may benefit from asset improvements.",
+      "risks": "Refinancing costs, vacancies and softer leasing demand.",
+      "verify_next": "DPU, gearing, interest coverage and retail/office reversions.",
+      "source_ids": [
+        "st",
+        "reits"
+      ],
+      "income_evidence": null,
+      "external_target": null,
+      "quantitative": {
+        "price_sgd": 2.26,
+        "overall": 67,
+        "rating": "Buy",
+        "technical": 45,
+        "momentum": 40,
+        "fundamental": 81,
+        "valuation": 68,
+        "data_quality": 100,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 2.67,
+        "analyst_upside": 18.22,
+        "analyst_count": 16
+      }
+    },
+    {
+      "ticker": "AJBU.SI",
+      "name": "Keppel DC REIT",
+      "sector": "REIT",
+      "research_as_of": "2026-12-24",
+      "research_status": "Research evidence available — verify issuer data",
+      "thesis": "Data-centre leasing can benefit from sustained infrastructure demand.",
+      "risks": "Concentration in technology customers, capex and financing risk.",
+      "verify_next": "DPU, contract renewals, utilisation and debt maturities.",
+      "source_ids": [
+        "st",
+        "reits"
+      ],
+      "income_evidence": null,
+      "external_target": null,
+      "quantitative": {
+        "price_sgd": 2.08,
+        "overall": 66,
+        "rating": "Buy",
+        "technical": 65,
+        "momentum": 38,
+        "fundamental": 78,
+        "valuation": 62,
+        "data_quality": 100,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 2.54,
+        "analyst_upside": 22.24,
+        "analyst_count": 16
+      }
+    },
+    {
+      "ticker": "U96.SI",
+      "name": "Sembcorp Industries",
+      "sector": "Industrial",
+      "research_as_of": "2026-12-24",
+      "research_status": "Research evidence available — verify issuer data",
+      "thesis": "Energy transition and infrastructure growth may support expansion.",
+      "risks": "Power prices, project execution and capital requirements.",
+      "verify_next": "Contracted capacity, cash generation and leverage.",
+      "source_ids": [
+        "st",
+        "dbs"
+      ],
+      "income_evidence": null,
+      "external_target": null,
+      "quantitative": {
+        "price_sgd": 6.41,
+        "overall": 68,
+        "rating": "Buy",
+        "technical": 75,
+        "momentum": 61,
+        "fundamental": 58,
+        "valuation": 90,
+        "data_quality": 100,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 6.77,
+        "analyst_upside": 5.55,
+        "analyst_count": 12
+      }
+    },
+    {
+      "ticker": "U11.SI",
+      "name": "UOB",
+      "sector": "Bank",
+      "research_as_of": "2026-12-24",
+      "research_status": "Limited coverage — verify fundamentals",
+      "thesis": "Post-correction valuation and regional franchise warrant research.",
+      "risks": "Credit costs, deposit competition and economic slowdown.",
+      "verify_next": "CET1, net interest margins and loan-loss trends.",
+      "source_ids": [
+        "st",
+        "banks"
+      ],
+      "income_evidence": null,
+      "external_target": {
+        "price_sgd": 38.2,
+        "source": "banks",
+        "label": "FSM target"
+      },
+      "quantitative": {
+        "price_sgd": 34.05,
+        "overall": 73,
+        "rating": "Buy",
+        "technical": 23,
+        "momentum": 22,
+        "fundamental": 93,
+        "valuation": 96,
+        "data_quality": 35,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 40.38,
+        "analyst_upside": 18.6,
+        "analyst_count": 16
+      }
+    },
+    {
+      "ticker": "O39.SI",
+      "name": "OCBC",
+      "sector": "Bank",
+      "research_as_of": "2026-12-24",
+      "research_status": "Limited coverage — verify fundamentals",
+      "thesis": "Wealth management and banking earnings provide a diversified franchise.",
+      "risks": "Margin pressure, credit risk and market volatility.",
+      "verify_next": "Capital strength, recurring earnings and ordinary payout.",
+      "source_ids": [
+        "st",
+        "banks"
+      ],
+      "income_evidence": null,
+      "external_target": {
+        "price_sgd": 29.0,
+        "source": "banks",
+        "label": "FSM target"
+      },
+      "quantitative": {
+        "price_sgd": 24.77,
+        "overall": 62,
+        "rating": "Hold",
+        "technical": 35,
+        "momentum": 26,
+        "fundamental": 79,
+        "valuation": 68,
+        "data_quality": 35,
+        "analyst_recommendation": "BUY",
+        "analyst_target": 29.7,
+        "analyst_upside": 19.91,
+        "analyst_count": 17
+      }
+    },
+    {
+      "ticker": "AIY.SI",
+      "name": "iFAST",
+      "sector": "Financial services",
+      "research_as_of": "2026-12-24",
+      "research_status": "Research evidence available — verify issuer data",
+      "thesis": "Platform scale and asset growth could improve operating leverage.",
+      "risks": "Execution risk and exposure to financial-market volumes.",
+      "verify_next": "Net inflows, recurring revenue and segment profitability.",
+      "source_ids": [
+        "st"
+      ],
+      "income_evidence": null,
+      "external_target": null,
+      "quantitative": {
+        "price_sgd": 7.34,
+        "overall": 59,
+        "rating": "Hold",
+        "technical": 45,
+        "momentum": 18,
+        "fundamental": 84,
+        "valuation": 71,
+        "data_quality": 100,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 11.39,
+        "analyst_upside": 55.14,
+        "analyst_count": 8
+      }
+    },
+    {
+      "ticker": "C52.SI",
+      "name": "ComfortDelGro",
+      "sector": "Transport",
+      "research_as_of": "2026-12-24",
+      "research_status": "Research evidence available — verify issuer data",
+      "thesis": "Contract-backed operations may support recurring cash generation.",
+      "risks": "Tender renewal, labour costs and capital requirements.",
+      "verify_next": "Contract profitability, free cash flow and payout cover.",
+      "source_ids": [
+        "st"
+      ],
+      "income_evidence": null,
+      "external_target": null,
+      "quantitative": {
+        "price_sgd": 1.21,
+        "overall": 58,
+        "rating": "Hold",
+        "technical": 45,
+        "momentum": 38,
+        "fundamental": 64,
+        "valuation": 87,
+        "data_quality": 75,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 1.36,
+        "analyst_upside": 12.12,
+        "analyst_count": 9
+      }
+    },
+    {
+      "ticker": "G13.SI",
+      "name": "Genting Singapore",
+      "sector": "Leisure",
+      "research_as_of": "2026-12-24",
+      "research_status": "Research evidence available — verify issuer data",
+      "thesis": "A weaker share price may create a value-research opportunity.",
+      "risks": "Gaming competition and redevelopment costs.",
+      "verify_next": "Operating cash flow, visitation, capex and dividend cover.",
+      "source_ids": [
+        "st"
+      ],
+      "income_evidence": null,
+      "external_target": null,
+      "quantitative": {
+        "price_sgd": 0.54,
+        "overall": 55,
+        "rating": "Hold",
+        "technical": 45,
+        "momentum": 32,
+        "fundamental": 60,
+        "valuation": 91,
+        "data_quality": 100,
+        "analyst_recommendation": "HOLD",
+        "analyst_target": 0.65,
+        "analyst_upside": 21.71,
+        "analyst_count": 15
+      }
+    }
+  ]
+}

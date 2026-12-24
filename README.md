@@ -247,3 +247,14 @@ python -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
 To restore the original layout as the default in a future change, remove the final presentation step and run the existing generation workflow. No scoring or signal migration is required.
+
+
+## Singapore Investment Opportunities (separate research lens)
+
+[Open the Singapore research page](https://vasanthan1276.github.io/stock-intelligence-dashboard/singapore-opportunities/).
+It independently projects the latest saved stock snapshot into a small public research data feed and page. It preserves the existing scanner, model version, quantitative ranking, stock-detail pages, Micron signal and prediction-market analysis. It does **not** generate a new numerical long-term rating.
+
+- `singapore_opportunities.py` builds `docs/singapore-opportunities/index.html` and `docs/data/singapore-opportunities.json`, with dated, manually curated catalyst/risk/verification notes. The initial seed uses published 24 Dec 2026 individual stock reports; scheduled generation reads the last saved stock-history snapshot only. Never silently backfill missing stocks from an older snapshot.
+- Scores and consensus refresh when the existing workflow runs; original market-data limitations remain. No automatic refresh of editorial research, external named targets or income evidence is claimed. Income basis and date are explicit, and missing data is not zero. The page flags old scan timestamps and data coverage below 70%.
+- The private Wealth Hub can consume the public, read-only v1 JSON via its own secure environment. The page links to the secured Assets view but does not retrieve or publish holdings, balances, tokens or personal financial data. No trades or position sizes are generated. The illustrative income calculator keeps all inputs in the tab.
+- To test: `python -m unittest discover -s tests -p 'test_singapore_opportunities.py' -v`. To regenerate from a saved scan: `python singapore_opportunities.py`. The scheduled additive step runs after the existing generators and is non-blocking for the original dashboard; failed generation leaves the last successful evidence visible with its date.
