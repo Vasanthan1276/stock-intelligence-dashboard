@@ -1,6 +1,6 @@
 {
   "schema_version": "singapore-opportunities-v1",
-  "stock_snapshot_as_of": "2026-12-25T10:42:00.288876+08:00",
+  "stock_snapshot_as_of": "2026-12-26T10:29:44.015489+08:00",
   "stock_source": "Latest saved score-history.json snapshot",
   "scoring_model_version": "v2-sector-specific",
   "research_as_of": "2026-12-24",
@@ -379,7 +379,7 @@
         "fundamental": 64,
         "valuation": 87,
         "data_quality": 75,
-        "analyst_recommendation": "HOLD",
+        "analyst_recommendation": "NONE",
         "analyst_target": 1.35668,
         "analyst_upside": 0.12122310514771328,
         "analyst_count": 9

@@ -1,6 +1,6 @@
 {
   "schema_version": "us-opportunities-v1",
-  "stock_snapshot_as_of": "2026-12-25T10:42:00.288876+08:00",
+  "stock_snapshot_as_of": "2026-12-26T10:29:44.015489+08:00",
   "stock_source": "Latest saved score-history.json snapshot",
   "scoring_model_version": "v2-sector-specific",
   "scope": "Public research from the existing US-market scan only. No holdings, balances, trade instructions, personal allocations or new scores.",
@@ -939,8 +939,8 @@
         "valuation": 45,
         "data_quality": 100,
         "analyst_recommendation": "NONE",
-        "analyst_target": 5.19665,
-        "analyst_upside": -0.006376676663835679,
+        "analyst_target": 5.197763,
+        "analyst_upside": -0.0061638659571547905,
         "analyst_count": 4
       },
       "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
@@ -1018,7 +1018,7 @@
         "fundamental": 79,
         "valuation": 90,
         "data_quality": 100,
-        "analyst_recommendation": "BUY",
+        "analyst_recommendation": "NONE",
         "analyst_target": 31.21429,
         "analyst_upside": 0.6982748327121304,
         "analyst_count": 14
@@ -1039,8 +1039,8 @@
         "valuation": 59,
         "data_quality": 100,
         "analyst_recommendation": "STRONG BUY",
-        "analyst_target": 1969.347,
-        "analyst_upside": 0.4646994085599383,
+        "analyst_target": 1969.895,
+        "analyst_upside": 0.4651069828857888,
         "analyst_count": 16
       },
       "research_check": "Review wafer-fab spending, bookings, customer concentration, and export restrictions."
@@ -1266,6 +1266,26 @@
       "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
     },
     {
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "sector": "Semiconductor Equipment",
+      "quantitative": {
+        "price_usd": 179.05,
+        "overall": 57,
+        "rating": "Hold",
+        "technical": 30,
+        "momentum": 6,
+        "fundamental": 95,
+        "valuation": 76,
+        "data_quality": 100,
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 327.23334,
+        "analyst_upside": 0.8276086815000332,
+        "analyst_count": 30
+      },
+      "research_check": "Review wafer-fab spending, bookings, customer concentration, and export restrictions."
+    },
+    {
       "ticker": "MRK",
       "name": "Merck",
       "sector": "Healthcare",
@@ -1326,22 +1346,22 @@
       "research_check": "Review capital, credit losses, funding costs, fee income, and return on equity."
     },
     {
-      "ticker": "LRCX",
-      "name": "Lam Research",
+      "ticker": "KLAC",
+      "name": "KLA",
       "sector": "Semiconductor Equipment",
       "quantitative": {
-        "price_usd": 179.05,
+        "price_usd": 138.6,
         "overall": 56,
         "rating": "Hold",
         "technical": 30,
-        "momentum": 6,
-        "fundamental": 95,
-        "valuation": 71,
+        "momentum": 16,
+        "fundamental": 93,
+        "valuation": 59,
         "data_quality": 100,
-        "analyst_recommendation": "STRONG BUY",
-        "analyst_target": 327.23334,
-        "analyst_upside": 0.8276086815000332,
-        "analyst_count": 30
+        "analyst_recommendation": "BUY",
+        "analyst_target": 206.8077,
+        "analyst_upside": 0.49211898191073944,
+        "analyst_count": 26
       },
       "research_check": "Review wafer-fab spending, bookings, customer concentration, and export restrictions."
     },
@@ -1404,26 +1424,6 @@
         "analyst_count": 22
       },
       "research_check": "Review product concentration, patent expiries, pipeline execution, and reimbursement."
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA",
-      "sector": "Semiconductor Equipment",
-      "quantitative": {
-        "price_usd": 138.6,
-        "overall": 55,
-        "rating": "Hold",
-        "technical": 30,
-        "momentum": 16,
-        "fundamental": 93,
-        "valuation": 52,
-        "data_quality": 100,
-        "analyst_recommendation": "BUY",
-        "analyst_target": 206.8077,
-        "analyst_upside": 0.49211898191073944,
-        "analyst_count": 26
-      },
-      "research_check": "Review wafer-fab spending, bookings, customer concentration, and export restrictions."
     },
     {
       "ticker": "QCOM",
@@ -1519,8 +1519,8 @@
         "valuation": 100,
         "data_quality": 100,
         "analyst_recommendation": "STRONG BUY",
-        "analyst_target": 6.086525,
-        "analyst_upside": 0.4595982946382464,
+        "analyst_target": 6.095557,
+        "analyst_upside": 0.46176424184082476,
         "analyst_count": 7
       },
       "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
@@ -1859,8 +1859,8 @@
         "valuation": 55,
         "data_quality": 85,
         "analyst_recommendation": "BUY",
-        "analyst_target": 1.0679474,
-        "analyst_upside": 1.3016108420901293,
+        "analyst_target": 1.0695322,
+        "analyst_upside": 1.3050263594297893,
         "analyst_count": 18
       },
       "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
