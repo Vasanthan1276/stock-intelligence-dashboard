@@ -7,6 +7,23 @@ def sample():
             "stocks":{r[0]:{"market":"Singapore","price":4.26,"overall":64,"rating":"Hold","data_quality":100,"analyst_target":5.13,"technical":58,"momentum":44,"fundamental":75,"valuation":72,"analyst_count":16} for r in RESEARCH}}
 
 class ResearchTests(unittest.TestCase):
+    def test_analyst_upside_displays_ratio_once_and_preserves_sort_key(self):
+        # The scanner supplies (target / price) - 1. The UI alone converts to percent.
+        for ratio, label in ((0.151575859, "+15.2%"), (-0.0724, "-7.2%"),
+                             (0, "+0.0%"), (1.234, "+123.4%"), (None, "—")):
+            with self.subTest(ratio=ratio):
+                snapshot = sample()
+                row = snapshot["stocks"][RESEARCH[0][0]]
+                row.update(price=100, analyst_upside=ratio,
+                           analyst_target=100 * (1 + ratio) if ratio is not None else None,
+                           analyst_recommendation="HOLD", analyst_count=11)
+                report = build(snapshot)
+                html = render(report)
+                self.assertIn(f" · {label}<br>11 opinions", html)
+                self.assertEqual(report["candidates"][0]["quantitative"]["analyst_upside"], ratio)
+                if ratio is not None:
+                    self.assertIn(f'data-upside="{ratio}"', html)
+
     def test_original_scores_and_input_are_unchanged(self):
         s=sample(); original=copy.deepcopy(s)
         r=build(s); self.assertEqual(original,s)

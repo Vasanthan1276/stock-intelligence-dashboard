@@ -7,10 +7,27 @@ from pathlib import Path
 from us_opportunities import build, render, publish, ClassicUSSeed
 
 def sample():
-    row={"market":"US","name":"Example","price":100,"sector":"Technology","overall":67,"rating":"Buy","technical":55,"momentum":60,"fundamental":80,"valuation":65,"data_quality":95,"analyst_target":120,"analyst_upside":20,"analyst_recommendation":"BUY","analyst_count":5}
+    row={"market":"US","name":"Example","price":100,"sector":"Technology","overall":67,"rating":"Buy","technical":55,"momentum":60,"fundamental":80,"valuation":65,"data_quality":95,"analyst_target":120,"analyst_upside":0.20,"analyst_recommendation":"BUY","analyst_count":5}
     return {"timestamp":"2026-12-24T10:51:00+08:00","scoring_model_version":"v2-sector-specific","stocks":{"ABC":row,"SG.SI":{**row,"market":"Singapore"},"DEF":{**row,"overall":None,"price":None,"analyst_target":None,"data_quality":None}}}
 
 class USResearchTests(unittest.TestCase):
+    def test_analyst_upside_displays_ratio_once_and_preserves_sort_key(self):
+        # The scanner supplies (target / price) - 1. The UI alone converts to percent.
+        for ratio, label in ((0.151575859, "+15.2%"), (-0.0724, "-7.2%"),
+                             (0, "+0.0%"), (1.234, "+123.4%"), (None, "—")):
+            with self.subTest(ratio=ratio):
+                snapshot = sample()
+                row = snapshot["stocks"]["ABC"]
+                row.update(price=100, analyst_upside=ratio,
+                           analyst_target=100 * (1 + ratio) if ratio is not None else None,
+                           analyst_recommendation="HOLD", analyst_count=11)
+                report = build(snapshot)
+                html = render(report)
+                self.assertIn(f" · {label}<br>11 opinions", html)
+                self.assertEqual(report["candidates"][0]["quantitative"]["analyst_upside"], ratio)
+                if ratio is not None:
+                    self.assertIn(f'data-upside="{ratio}"', html)
+
     def test_filter_and_preserve_score(self):
         s=sample()
         before=copy.deepcopy(s)

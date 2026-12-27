@@ -70,7 +70,7 @@ def esc(x):
     return escape(str(x if x is not None else "—"),quote=True)
 def money(x): return "—" if x is None else f"S${x:,.2f}"
 def score(x): return "—" if x is None else f"{x:g}"
-def pct(x): return "—" if x is None else f"{x:+.1f}%"
+def pct(x): return "—" if x is None else f"{x:+.1%}"
 def source_link(source_id):
     s=SOURCES[source_id]
     return f'<a href="{esc(s["url"])}">{esc(s["title"])}</a> <span class="muted">({esc(s["date"])})</span>'
