@@ -1,6 +1,6 @@
 {
   "schema_version": "singapore-opportunities-v1",
-  "stock_snapshot_as_of": "2026-12-31T10:53:41.172507+08:00",
+  "stock_snapshot_as_of": "2027-01-01T10:59:58.199765+08:00",
   "stock_source": "Latest saved score-history.json snapshot",
   "scoring_model_version": "v2-sector-specific",
   "research_as_of": "2026-12-24",
@@ -79,17 +79,17 @@
         "label": "DBS target reported in the article"
       },
       "quantitative": {
-        "price_sgd": 4.26,
-        "overall": 66,
+        "price_sgd": 4.28,
+        "overall": 67,
         "rating": "Buy",
         "technical": 65,
-        "momentum": 43,
+        "momentum": 52,
         "fundamental": 75,
         "valuation": 72,
         "data_quality": 100,
-        "analyst_recommendation": "STRONG BUY",
+        "analyst_recommendation": "NONE",
         "analyst_target": 5.135,
-        "analyst_upside": 0.20539899626902924,
+        "analyst_upside": 0.19976629632687226,
         "analyst_count": 16
       }
     },
@@ -120,7 +120,7 @@
         "label": "FSM target"
       },
       "quantitative": {
-        "price_sgd": 61.64,
+        "price_sgd": 61.63,
         "overall": 52,
         "rating": "Hold",
         "technical": 23,
@@ -128,9 +128,9 @@
         "fundamental": 71,
         "valuation": 56,
         "data_quality": 35,
-        "analyst_recommendation": "BUY",
+        "analyst_recommendation": "NONE",
         "analyst_target": 76.67529,
-        "analyst_upside": 0.24392100517892823,
+        "analyst_upside": 0.24412280822867882,
         "analyst_count": 17
       }
     },
@@ -155,7 +155,7 @@
       },
       "external_target": null,
       "quantitative": {
-        "price_sgd": 2.12,
+        "price_sgd": 2.13,
         "overall": 64,
         "rating": "Hold",
         "technical": 38,
@@ -165,7 +165,7 @@
         "data_quality": 100,
         "analyst_recommendation": "NONE",
         "analyst_target": 2.89438,
-        "analyst_upside": 0.36527365860526917,
+        "analyst_upside": 0.35886377675604786,
         "analyst_count": 16
       }
     },
@@ -215,17 +215,17 @@
       "income_evidence": null,
       "external_target": null,
       "quantitative": {
-        "price_sgd": 2.05,
-        "overall": 65,
+        "price_sgd": 2.04,
+        "overall": 66,
         "rating": "Buy",
-        "technical": 38,
+        "technical": 45,
         "momentum": 29,
         "fundamental": 78,
         "valuation": 71,
         "data_quality": 100,
         "analyst_recommendation": "NONE",
         "analyst_target": 2.5425,
-        "analyst_upside": 0.2402439312875313,
+        "analyst_upside": 0.24632355271738748,
         "analyst_count": 16
       }
     },
@@ -279,7 +279,7 @@
         "label": "FSM target"
       },
       "quantitative": {
-        "price_sgd": 34.12,
+        "price_sgd": 34.17,
         "overall": 72,
         "rating": "Buy",
         "technical": 30,
@@ -287,9 +287,9 @@
         "fundamental": 93,
         "valuation": 96,
         "data_quality": 35,
-        "analyst_recommendation": "HOLD",
+        "analyst_recommendation": "NONE",
         "analyst_target": 40.38375,
-        "analyst_upside": 0.18358004877490863,
+        "analyst_upside": 0.18184817571052503,
         "analyst_count": 16
       }
     },
@@ -313,7 +313,7 @@
         "label": "FSM target"
       },
       "quantitative": {
-        "price_sgd": 24.84,
+        "price_sgd": 24.89,
         "overall": 61,
         "rating": "Hold",
         "technical": 33,
@@ -323,7 +323,7 @@
         "data_quality": 35,
         "analyst_recommendation": "BUY",
         "analyst_target": 29.70235,
-        "analyst_upside": 0.19574677204281477,
+        "analyst_upside": 0.19334474601686735,
         "analyst_count": 17
       }
     },
@@ -342,17 +342,17 @@
       "income_evidence": null,
       "external_target": null,
       "quantitative": {
-        "price_sgd": 7.52,
-        "overall": 60,
+        "price_sgd": 7.55,
+        "overall": 64,
         "rating": "Hold",
-        "technical": 45,
+        "technical": 58,
         "momentum": 24,
         "fundamental": 84,
         "valuation": 71,
         "data_quality": 100,
         "analyst_recommendation": "STRONG BUY",
         "analyst_target": 11.3875,
-        "analyst_upside": 0.5142952166067671,
+        "analyst_upside": 0.5082781075918914,
         "analyst_count": 8
       }
     },
@@ -400,17 +400,17 @@
       "income_evidence": null,
       "external_target": null,
       "quantitative": {
-        "price_sgd": 0.555,
-        "overall": 55,
+        "price_sgd": 0.545,
+        "overall": 54,
         "rating": "Hold",
-        "technical": 50,
-        "momentum": 35,
-        "fundamental": 57,
-        "valuation": 82,
+        "technical": 38,
+        "momentum": 34,
+        "fundamental": 60,
+        "valuation": 91,
         "data_quality": 100,
         "analyst_recommendation": "HOLD",
         "analyst_target": 0.65116,
-        "analyst_upside": 0.1732612461408678,
+        "analyst_upside": 0.19478895423817977,
         "analyst_count": 15
       }
     }
