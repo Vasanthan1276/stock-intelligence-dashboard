@@ -1,6 +1,6 @@
 {
   "schema_version": "us-opportunities-v1",
-  "stock_snapshot_as_of": "2027-01-01T10:59:58.199765+08:00",
+  "stock_snapshot_as_of": "2027-01-02T10:48:29.176229+08:00",
   "stock_source": "Latest saved score-history.json snapshot",
   "scoring_model_version": "v2-sector-specific",
   "scope": "Public research from the existing US-market scan only. No holdings, balances, trade instructions, personal allocations or new scores.",
@@ -379,9 +379,9 @@
         "valuation": 96,
         "data_quality": 100,
         "analyst_recommendation": "HOLD",
-        "analyst_target": 21.7,
-        "analyst_upside": -0.18267417613671877,
-        "analyst_count": 10
+        "analyst_target": 21.77778,
+        "analyst_upside": -0.1797446091975443,
+        "analyst_count": 9
       },
       "research_check": "Review recurring revenue, growth versus valuation, cash generation, and capital intensity."
     },
@@ -799,8 +799,8 @@
         "valuation": 45,
         "data_quality": 100,
         "analyst_recommendation": "NONE",
-        "analyst_target": 5.11778,
-        "analyst_upside": -0.028884246959665516,
+        "analyst_target": 5.119939,
+        "analyst_upside": -0.028474569538827987,
         "analyst_count": 4
       },
       "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."
@@ -859,8 +859,8 @@
         "valuation": 59,
         "data_quality": 100,
         "analyst_recommendation": "STRONG BUY",
-        "analyst_target": 1937.0854,
-        "analyst_upside": 0.4303327530496621,
+        "analyst_target": 1937.9025,
+        "analyst_upside": 0.430936095004806,
         "analyst_count": 17
       },
       "research_check": "Review wafer-fab spending, bookings, customer concentration, and export restrictions."
@@ -918,10 +918,10 @@
         "fundamental": 95,
         "valuation": 92,
         "data_quality": 100,
-        "analyst_recommendation": "NONE",
-        "analyst_target": 592.09296,
-        "analyst_upside": 0.7461233489471664,
-        "analyst_count": 20
+        "analyst_recommendation": "STRONG BUY",
+        "analyst_target": 596.93994,
+        "analyst_upside": 0.7604174303189157,
+        "analyst_count": 19
       },
       "research_check": "Review memory or chip cycles, customer concentration, inventory, capacity, and gross margins."
     },
@@ -1498,7 +1498,7 @@
         "fundamental": 38,
         "valuation": 25,
         "data_quality": 85,
-        "analyst_recommendation": "BUY",
+        "analyst_recommendation": "NONE",
         "analyst_target": 22.53333,
         "analyst_upside": 0.23200267206494618,
         "analyst_count": 18
@@ -1759,9 +1759,9 @@
         "valuation": 50,
         "data_quality": 100,
         "analyst_recommendation": "BUY",
-        "analyst_target": 86.80952,
-        "analyst_upside": 0.5635720332178229,
-        "analyst_count": 42
+        "analyst_target": 87.21951,
+        "analyst_upside": 0.5709565792664473,
+        "analyst_count": 41
       },
       "research_check": "Review memory or chip cycles, customer concentration, inventory, capacity, and gross margins."
     },
@@ -1859,8 +1859,8 @@
         "valuation": 55,
         "data_quality": 85,
         "analyst_recommendation": "BUY",
-        "analyst_target": 1.0721968,
-        "analyst_upside": 1.510999612933957,
+        "analyst_target": 1.0721729,
+        "analyst_upside": 1.510943641035189,
         "analyst_count": 18
       },
       "research_check": "Review engagement or subscriber growth, advertising demand, capex, and competition."

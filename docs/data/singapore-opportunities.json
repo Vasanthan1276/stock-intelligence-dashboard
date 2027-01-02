@@ -1,6 +1,6 @@
 {
   "schema_version": "singapore-opportunities-v1",
-  "stock_snapshot_as_of": "2027-01-01T10:59:58.199765+08:00",
+  "stock_snapshot_as_of": "2027-01-02T10:48:29.176229+08:00",
   "stock_source": "Latest saved score-history.json snapshot",
   "scoring_model_version": "v2-sector-specific",
   "research_as_of": "2026-12-24",
@@ -321,7 +321,7 @@
         "fundamental": 79,
         "valuation": 68,
         "data_quality": 35,
-        "analyst_recommendation": "BUY",
+        "analyst_recommendation": "NONE",
         "analyst_target": 29.70235,
         "analyst_upside": 0.19334474601686735,
         "analyst_count": 17
@@ -350,7 +350,7 @@
         "fundamental": 84,
         "valuation": 71,
         "data_quality": 100,
-        "analyst_recommendation": "STRONG BUY",
+        "analyst_recommendation": "NONE",
         "analyst_target": 11.3875,
         "analyst_upside": 0.5082781075918914,
         "analyst_count": 8
